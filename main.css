@@ -189,6 +189,7 @@ img {
         list-style-type: none;
         display: inline-flex;
         padding: 2px;
+        border-style: solid;
     }
 
     display: inline-flex;
@@ -360,6 +361,7 @@ img {
     padding: 14px 25px;
     color: black;
     border: solid, 2px, black;
+    border-style: solid;
     text-align: center;
     background-image: url(/assets/buttons/top_left.svg), url(/assets/buttons/top_right.svg), url(/assets/buttons/bottom_left.svg);
     background-repeat: no-repeat;
