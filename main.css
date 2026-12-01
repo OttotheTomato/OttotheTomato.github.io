@@ -26,11 +26,35 @@ img {
 .verticalShowcaseContainer {
     margin: auto;
     display: flex;
+    width: 100%;
     flex-direction: row;
+    justify-content: center;
+    gap: 2%;
 }
 
 .verticalShowcase {
-    width: 25%;
+    width: 100%;
+    border: black, 5px, solid;
+    padding: 10px;
+    grid-template-areas: "Title"
+        "Image"
+        "Body";
+}
+
+.verticalShowcase div.header {
+    font-weight: bold;
+    justify-content: center;
+    grid-area: Title;
+}
+
+.verticalShowcase img {
+    width: 100%;
+    object-fit: cover;
+    grid-area: Image;
+}
+
+.verticalShowcase div.body {
+    grid-area: body;
 }
 
 .modal {
